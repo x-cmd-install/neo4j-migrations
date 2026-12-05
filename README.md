@@ -14,12 +14,12 @@ x install neo4j-migrations
 
 ## Code insight
 
-Total: **45,003** lines of code across **601** files in the top 5 languages.
+Total: **44,986** lines of code across **597** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 31,192 | 13,259 | 8,329 | 462 |
-| Xml | 6,654 | 781 | 304 | 109 |
+| Java | 31,161 | 13,181 | 8,313 | 458 |
+| Xml | 6,668 | 781 | 306 | 109 |
 | Json | 3,274 | 0 | 0 | 6 |
 | AsciiDoc | 2,955 | 38 | 882 | 17 |
 | Sh | 324 | 84 | 58 | 7 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `4.3.1` (2026-11-18)
-- **Last commit**: 2026-11-18
+- **Latest**: `4.4.0` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 5
 
 ## Popularity
@@ -52,28 +52,28 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 1777 · **Open PRs**: 6 · **Closed issues**: 123 · **Open issues**: 7 · **Commits**: 2602
+- **Releases**: 145 · **Merged PRs**: 1782 · **Open PRs**: 0 · **Closed issues**: 123 · **Open issues**: 7 · **Commits**: 2614
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 10 | 6 | 0 | 0 | 26 |
-| last60d | 2026-10-05 | 4 | 11 | 6 | 0 | 0 | 41 |
-| 90d | 2026-09-05 | 5 | 42 | 6 | 0 | 0 | 75 |
-| last180d | 2026-06-07 | 8 | 94 | 6 | 1 | 0 | 151 |
-| 360d | 2025-12-09 | 18 | 222 | 6 | 5 | 0 | 335 |
-| last720d | 2024-12-14 | 38 | 497 | 6 | 13 | 2 | 717 |
+| 30d | 2026-11-05 | 4 | 15 | 0 | 0 | 0 | 38 |
+| last60d | 2026-10-06 | 5 | 16 | 0 | 0 | 0 | 53 |
+| 90d | 2026-09-06 | 6 | 47 | 0 | 0 | 0 | 87 |
+| last180d | 2026-06-08 | 9 | 94 | 0 | 1 | 0 | 163 |
+| 360d | 2025-12-10 | 19 | 227 | 0 | 5 | 0 | 347 |
+| last720d | 2024-12-15 | 39 | 502 | 0 | 13 | 2 | 729 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums_sha256.txt](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/checksums_sha256.txt) | 413 B | `other` |
-| [neo4j-migrations-4.3.1-linux-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-linux-x86_64.zip) | 16.6 MiB | `native/linux/x64` |
-| [neo4j-migrations-4.3.1-osx-aarch_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-osx-aarch_64.zip) | 15.9 MiB | `native/darwin/x64` |
-| [neo4j-migrations-4.3.1-windows-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-windows-x86_64.zip) | 16.0 MiB | `native/win/x64` |
-| [neo4j-migrations-4.3.1.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1.zip) | 6.3 MiB | `other` |
+| [checksums_sha256.txt](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/checksums_sha256.txt) | 413 B | `other` |
+| [neo4j-migrations-4.4.0-linux-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-linux-x86_64.zip) | 15.2 MiB | `native/linux/x64` |
+| [neo4j-migrations-4.4.0-osx-aarch_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-osx-aarch_64.zip) | 14.9 MiB | `native/darwin/x64` |
+| [neo4j-migrations-4.4.0-windows-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-windows-x86_64.zip) | 14.8 MiB | `native/win/x64` |
+| [neo4j-migrations-4.4.0.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0.zip) | 6.5 MiB | `other` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:34:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:54:15Z._

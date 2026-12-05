@@ -14,12 +14,12 @@ x install neo4j-migrations
 
 ## 代码洞察
 
-合计: **45,003** 行代码（覆盖前 5 种语言、共 **601** 个文件）。
+合计: **44,986** 行代码（覆盖前 5 种语言、共 **597** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 31,192 | 13,259 | 8,329 | 462 |
-| Xml | 6,654 | 781 | 304 | 109 |
+| Java | 31,161 | 13,181 | 8,313 | 458 |
+| Xml | 6,668 | 781 | 306 | 109 |
 | Json | 3,274 | 0 | 0 | 6 |
 | AsciiDoc | 2,955 | 38 | 882 | 17 |
 | Sh | 324 | 84 | 58 | 7 |
@@ -42,8 +42,8 @@ x install neo4j-migrations
 
 ## 发布
 
-- **最新版本**: `4.3.1` (2026-11-18)
-- **最近提交**: 2026-11-18
+- **最新版本**: `4.4.0` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -52,28 +52,28 @@ x install neo4j-migrations
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 1777 · **开放 PR**: 6 · **已关闭 issue**: 123 · **开放 issue**: 7 · **提交数**: 2602
+- **发布数**: 145 · **已合并 PR**: 1782 · **开放 PR**: 0 · **已关闭 issue**: 123 · **开放 issue**: 7 · **提交数**: 2614
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 10 | 6 | 0 | 0 | 26 |
-| last60d | 2026-10-05 | 4 | 11 | 6 | 0 | 0 | 41 |
-| 90d | 2026-09-05 | 5 | 42 | 6 | 0 | 0 | 75 |
-| last180d | 2026-06-07 | 8 | 94 | 6 | 1 | 0 | 151 |
-| 360d | 2025-12-09 | 18 | 222 | 6 | 5 | 0 | 335 |
-| last720d | 2024-12-14 | 38 | 497 | 6 | 13 | 2 | 717 |
+| 30d | 2026-11-05 | 4 | 15 | 0 | 0 | 0 | 38 |
+| last60d | 2026-10-06 | 5 | 16 | 0 | 0 | 0 | 53 |
+| 90d | 2026-09-06 | 6 | 47 | 0 | 0 | 0 | 87 |
+| last180d | 2026-06-08 | 9 | 94 | 0 | 1 | 0 | 163 |
+| 360d | 2025-12-10 | 19 | 227 | 0 | 5 | 0 | 347 |
+| last720d | 2024-12-15 | 39 | 502 | 0 | 13 | 2 | 729 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums_sha256.txt](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/checksums_sha256.txt) | 413 B | `other` |
-| [neo4j-migrations-4.3.1-linux-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-linux-x86_64.zip) | 16.6 MiB | `native/linux/x64` |
-| [neo4j-migrations-4.3.1-osx-aarch_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-osx-aarch_64.zip) | 15.9 MiB | `native/darwin/x64` |
-| [neo4j-migrations-4.3.1-windows-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1-windows-x86_64.zip) | 16.0 MiB | `native/win/x64` |
-| [neo4j-migrations-4.3.1.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.3.1/neo4j-migrations-4.3.1.zip) | 6.3 MiB | `other` |
+| [checksums_sha256.txt](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/checksums_sha256.txt) | 413 B | `other` |
+| [neo4j-migrations-4.4.0-linux-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-linux-x86_64.zip) | 15.2 MiB | `native/linux/x64` |
+| [neo4j-migrations-4.4.0-osx-aarch_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-osx-aarch_64.zip) | 14.9 MiB | `native/darwin/x64` |
+| [neo4j-migrations-4.4.0-windows-x86_64.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-windows-x86_64.zip) | 14.8 MiB | `native/win/x64` |
+| [neo4j-migrations-4.4.0.zip](https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0.zip) | 6.5 MiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ neo4j-migrations 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:34:16Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:54:16Z._
