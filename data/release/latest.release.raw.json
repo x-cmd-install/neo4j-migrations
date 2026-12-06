@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15892161,
       "digest": "sha256:8f90f868296fa3359cb877f5dbe8a1fe7eb7a7b5c65f0a1fb917d201f5fd3e32",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T13:23:38Z",
       "updated_at": "2026-12-04T13:23:39Z",
       "browser_download_url": "https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-linux-x86_64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15618664,
       "digest": "sha256:3ced756bd3939a639e00a93e8eb479b06b6d88229a477f88a6643dbd82c5ddd4",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-04T13:23:40Z",
       "updated_at": "2026-12-04T13:23:41Z",
       "browser_download_url": "https://github.com/michael-simons/neo4j-migrations/releases/download/4.4.0/neo4j-migrations-4.4.0-osx-aarch_64.zip"
