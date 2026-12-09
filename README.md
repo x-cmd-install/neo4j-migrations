@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 147 · **Forks**: 27 · **Open issues**: 130 · **Contributors**: 17
+- **Stars**: 147 · **Forks**: 28 · **Open issues**: 130 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 15 | 5 | 0 | 0 | 29 |
-| last60d | 2026-10-09 | 5 | 16 | 5 | 0 | 0 | 53 |
-| 90d | 2026-09-09 | 5 | 37 | 5 | 0 | 0 | 64 |
-| last180d | 2026-06-11 | 9 | 94 | 5 | 1 | 0 | 163 |
-| 360d | 2025-12-13 | 18 | 227 | 5 | 5 | 0 | 342 |
-| last720d | 2024-12-18 | 39 | 496 | 5 | 13 | 2 | 729 |
+| 30d | 2026-11-09 | 4 | 10 | 5 | 0 | 0 | 29 |
+| last60d | 2026-10-10 | 5 | 16 | 5 | 0 | 0 | 53 |
+| 90d | 2026-09-10 | 5 | 37 | 5 | 0 | 0 | 64 |
+| last180d | 2026-06-12 | 9 | 94 | 5 | 1 | 0 | 163 |
+| 360d | 2025-12-14 | 18 | 227 | 5 | 5 | 0 | 342 |
+| last720d | 2024-12-19 | 39 | 496 | 5 | 13 | 2 | 723 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:53:15Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:24:13Z._
