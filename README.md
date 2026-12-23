@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 1785 · **Open PRs**: 5 · **Closed issues**: 125 · **Open issues**: 5 · **Commits**: 2620
+- **Releases**: 145 · **Merged PRs**: 1785 · **Open PRs**: 2 · **Closed issues**: 125 · **Open issues**: 5 · **Commits**: 2620
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 8 | 5 | 0 | 0 | 18 |
-| last60d | 2026-10-23 | 5 | 18 | 5 | 0 | 0 | 58 |
-| 90d | 2026-09-23 | 5 | 19 | 5 | 0 | 0 | 59 |
-| last180d | 2026-06-25 | 9 | 92 | 5 | 1 | 0 | 140 |
-| 360d | 2025-12-27 | 18 | 218 | 5 | 5 | 0 | 348 |
-| last720d | 2025-01-01 | 39 | 492 | 5 | 15 | 0 | 729 |
+| 30d | 2026-11-23 | 1 | 4 | 2 | 0 | 0 | 18 |
+| last60d | 2026-10-24 | 5 | 18 | 2 | 0 | 0 | 58 |
+| 90d | 2026-09-24 | 5 | 19 | 2 | 0 | 0 | 59 |
+| last180d | 2026-06-26 | 8 | 91 | 2 | 0 | 0 | 140 |
+| 360d | 2025-12-28 | 18 | 218 | 2 | 5 | 0 | 348 |
+| last720d | 2025-01-02 | 39 | 492 | 2 | 15 | 0 | 729 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:38:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:17:45Z._
