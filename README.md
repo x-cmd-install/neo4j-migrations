@@ -14,15 +14,15 @@ x install neo4j-migrations
 
 ## Code insight
 
-Total: **45,011** lines of code across **597** files in the top 5 languages.
+Total: **47,611** lines of code across **600** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 31,161 | 13,181 | 8,313 | 458 |
+| Java | 31,805 | 13,363 | 8,451 | 461 |
 | Xml | 6,693 | 787 | 307 | 109 |
 | Json | 3,274 | 0 | 0 | 6 |
-| AsciiDoc | 2,955 | 38 | 882 | 17 |
-| Sh | 324 | 84 | 58 | 7 |
+| AsciiDoc | 2,996 | 38 | 898 | 17 |
+| Sh | 1,262 | 72 | 88 | 7 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.4.0` (2026-12-04)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 1785 · **Open PRs**: 4 · **Closed issues**: 125 · **Open issues**: 5 · **Commits**: 2620
+- **Releases**: 145 · **Merged PRs**: 1791 · **Open PRs**: 0 · **Closed issues**: 130 · **Open issues**: 0 · **Commits**: 2629
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 4 | 4 | 0 | 0 | 18 |
-| last60d | 2026-10-29 | 5 | 18 | 4 | 0 | 0 | 44 |
-| 90d | 2026-09-29 | 5 | 19 | 4 | 0 | 0 | 59 |
-| last180d | 2026-07-01 | 7 | 82 | 4 | 0 | 0 | 139 |
-| 360d | 2026-01-02 | 18 | 217 | 4 | 5 | 0 | 331 |
-| last720d | 2025-01-07 | 39 | 489 | 4 | 15 | 0 | 718 |
+| 30d | 2026-11-29 | 1 | 10 | 0 | 0 | 0 | 27 |
+| last60d | 2026-10-30 | 5 | 24 | 0 | 0 | 0 | 53 |
+| 90d | 2026-09-30 | 5 | 25 | 0 | 0 | 0 | 68 |
+| last180d | 2026-07-02 | 7 | 88 | 0 | 0 | 0 | 148 |
+| 360d | 2026-01-03 | 18 | 223 | 0 | 5 | 0 | 340 |
+| last720d | 2025-01-08 | 39 | 495 | 0 | 15 | 0 | 727 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:06:04Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:51Z._
