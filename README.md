@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 10 | 0 | 0 | 0 | 27 |
-| last60d | 2026-10-30 | 5 | 24 | 0 | 0 | 0 | 53 |
-| 90d | 2026-09-30 | 5 | 25 | 0 | 0 | 0 | 68 |
-| last180d | 2026-07-02 | 7 | 88 | 0 | 0 | 0 | 148 |
-| 360d | 2026-01-03 | 18 | 223 | 0 | 5 | 0 | 340 |
-| last720d | 2025-01-08 | 39 | 495 | 0 | 15 | 0 | 727 |
+| 30d | 2026-11-30 | 1 | 10 | 0 | 0 | 0 | 27 |
+| last60d | 2026-10-31 | 5 | 24 | 0 | 0 | 0 | 53 |
+| 90d | 2026-10-01 | 5 | 25 | 0 | 0 | 0 | 68 |
+| last180d | 2026-07-03 | 7 | 88 | 0 | 0 | 0 | 148 |
+| 360d | 2026-01-04 | 18 | 223 | 0 | 5 | 0 | 340 |
+| last720d | 2025-01-09 | 39 | 495 | 0 | 15 | 0 | 727 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:51Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:05:07Z._
