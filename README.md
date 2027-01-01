@@ -30,7 +30,7 @@ Overall score: **4.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/19 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 10 | 0 | 0 | 0 | 27 |
-| last60d | 2026-11-01 | 5 | 24 | 0 | 0 | 0 | 53 |
-| 90d | 2026-10-02 | 5 | 25 | 0 | 0 | 0 | 68 |
-| last180d | 2026-07-04 | 7 | 88 | 0 | 0 | 0 | 148 |
-| 360d | 2026-01-05 | 18 | 222 | 0 | 5 | 0 | 340 |
-| last720d | 2025-01-10 | 39 | 495 | 0 | 15 | 0 | 727 |
+| 30d | 2026-12-02 | 1 | 10 | 0 | 0 | 0 | 27 |
+| last60d | 2026-11-02 | 5 | 24 | 0 | 0 | 0 | 53 |
+| 90d | 2026-10-03 | 5 | 25 | 0 | 0 | 0 | 68 |
+| last180d | 2026-07-05 | 7 | 88 | 0 | 0 | 0 | 148 |
+| 360d | 2026-01-06 | 18 | 222 | 0 | 5 | 0 | 340 |
+| last720d | 2025-01-11 | 39 | 495 | 0 | 15 | 0 | 727 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for neo4j-migrations lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:05Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:42Z._
